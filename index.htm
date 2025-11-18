@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Estudio Jurídico Especializado</title>
+  <style>
+    
+    /* Estilos generales */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+    }
+
+    header, footer {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    h1, h2 {
+      color: #000000;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      padding: 1rem;
+    }
+
+    section {
+      background-color: white;
+      border-radius: 8px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Flex container para especialistas y áreas */
+    .flex-row {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .especialistas, .areas {
+      flex: 1;
+    }
+
+    /* Galería de especialistas */
+    .galeria {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+
+    .card {
+      width: 200px;
+      text-align: center;
+      border: 1px solid #ccc;
+      padding: 1rem;
+      border-radius: 8px;
+      background: #fafafa;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 6px;
+    }
+
+    /* Formulario con flexbox */
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    form label {
+      margin-top: 1rem;
+    }
+
+    input, select, textarea, button {
+      padding: 0.75rem;
+      font-size: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      margin-top: 0.25rem;
+    }
+
+    button {
+      margin-top: 1.5rem;
+      background-color: #3498db;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+    }
+
+    button:hover {
+      background-color: #2980b9;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      background-color: var(--accent-color);
+      padding: 0.5rem;
+    }
+
+    nav a {
+      color: rgb(0, 0, 0);
+      text-decoration: none;
+    }
+    /* Responsividad */
+    @media (min-width: 768px) {
+      .flex-row {
+        flex-direction: row;
+      }
+
+      main {
+        padding: 2rem 4rem;
+      }
+
+      .card {
+        width: 180px;
+      }
+
+      form {
+        max-width: 600px;
+        margin: auto;
+      }
+    }
+
+    @media (max-width: 480px) {
+      input, select, textarea, button {
+        font-size: 0.95rem;
+      }
+
+      .card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Estudio Jurídico Especializado</h1>
+  </header>
+
+  <nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#especialistas">Especialistas</a>
+    <a href="#areas">Áreas</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <main>
+    <!-- Servicios -->
+    <section class="servicios">
+      <h2>Nuestros Servicios</h2>
+      <ul>
+        <li>Asesoría legal en todas las áreas del derecho</li>
+        <li>Consultoría empresarial</li>
+        <li>Gestión de litigios y defensa jurídica</li>
+        <li>Contratos, herencias y sucesiones</li>
+      </ul>
+    </section>
+
+    <!-- Especialistas y Áreas en fila flexible -->
+    <div class="flex-row">
+      <!-- Especialistas -->
+      <section class="especialistas">
+        <h2>Nuestros Especialistas</h2>
+        <div class="galeria">
+          <div class="card">
+            <img src="especialista1.jpg" alt="Juan Pérez">
+            <p>Dr. Juan Pérez</p>
+          </div>
+          <div class="card">
+            <img src="especialista2.jpg" alt="María López">
+            <p>Dra. María López</p>
+          </div>
+          
+          <did class="card">
+            <img src="especialista3.jpg" alt="Carlos Gomez"
+            <p>Dr. Carlos Gomez</p>
+          </did>
+        </div>
+      </section>
+
+      <!-- Áreas de Especialización -->
+      <section class="areas">
+        <h2>Áreas de Especialización</h2>
+       <table border="1" width="100%">
+        <tr><th>Área</th><th>Descripción</th></tr>
+        <tr><td>Derecho Laboral</td><td>Asesoramiento en relaciones laborales, contratos, y conflictos.</td></tr>
+        <tr><td>Derecho Tributario</td><td>Consultoría fiscal y defensa ante autoridades tributarias.</td></tr>
+        <tr><td>Derecho Mercantil</td><td>Constitución de empresas, contratos mercantiles y más.</td></tr>
+        <tr><td>Derecho Civil</td><td>Herencias, contratos civiles, arrendamientos y familia.</td></tr>
+        <tr><td>Derecho Procesal</td><td>Representación en juicios civiles, penales y administrativos.</td></tr>
+      </table>
+      </section>
+    </div>
+
+    <!-- Formulario de Contacto -->
+    <section class="formulario">
+      <h2>Formulario de Contacto</h2>
+      <form action="#" method="post">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Correo Electrónico:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="telefono">Teléfono Móvil:</label>
+        <input type="tel" id="telefono" name="telefono" required>
+
+        <label for="pais">País:</label>
+        <select id="pais" name="pais" required>
+          <option value="">Seleccione su país</option>
+          <option value="arg">Argentina</option>
+          <option value="mex">México</option>
+          <option value="col">Chile</option>
+          <option value="esp">España</option>
+          <option value="otro">Otro</option>
+        </select>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Estudio Jurídico. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
+ 
